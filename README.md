@@ -18,6 +18,6 @@ Built with [`eframe`](https://github.com/emilk/egui/tree/master/crates/eframe) /
 Requires the [Rust toolchain](https://www.rust-lang.org/tools/install) (`cargo` and `rustc`).
 
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/png_text_editor.git
+git clone [https://github.com/](https://github.com/)b-alvarez-2024/png_text_editor.git
 cd png_text_editor
 cargo build --release
